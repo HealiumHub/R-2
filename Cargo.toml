@@ -1,0 +1,59 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/r2-core",
+    "crates/r2-policy",
+    "crates/r2-store",
+    "crates/r2-protocol",
+    "crates/r2-agents",
+    "crates/r2-git",
+    "crates/r2-literature",
+    "crates/r2-science",
+    "crates/r2-manuscript",
+    "crates/r2-runtime",
+    "crates/r2-tui",
+    "crates/r2-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+r2-core = { path = "crates/r2-core" }
+r2-policy = { path = "crates/r2-policy" }
+r2-store = { path = "crates/r2-store" }
+r2-protocol = { path = "crates/r2-protocol" }
+r2-agents = { path = "crates/r2-agents" }
+r2-git = { path = "crates/r2-git" }
+r2-literature = { path = "crates/r2-literature" }
+r2-science = { path = "crates/r2-science" }
+r2-manuscript = { path = "crates/r2-manuscript" }
+r2-runtime = { path = "crates/r2-runtime" }
+r2-tui = { path = "crates/r2-tui" }
+
+async-trait = "0.1"
+axum = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+futures = "0.3"
+hex = "0.4"
+rand = "0.8"
+ratatui = "0.29"
+regex = "1.11"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled", "backup"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+sha2 = "0.10"
+tempfile = "3.14"
+thiserror = "2.0"
+tokio = { version = "1.42", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+tokio-util = "0.7"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1.11", features = ["v7", "v4", "serde"] }

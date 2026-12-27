@@ -1,0 +1,24 @@
+{
+  "name": "@r2/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "r2": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@r2/agents": "workspace:*",
+    "@r2/core": "workspace:*",
+    "@r2/git": "workspace:*",
+    "@r2/literature": "workspace:*",
+    "@r2/manuscript": "workspace:*",
+    "@r2/policy": "workspace:*",
+    "@r2/protocol": "workspace:*",
+    "@r2/runtime": "workspace:*",
+    "@r2/science": "workspace:*",
+    "@r2/store": "workspace:*",
+    "@r2/tui": "workspace:*",
+    "commander": "^13.1.0"
+  }
+}

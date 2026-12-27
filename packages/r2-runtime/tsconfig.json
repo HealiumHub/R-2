@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../r2-core" },
+    { "path": "../r2-git" },
+    { "path": "../r2-policy" },
+    { "path": "../r2-protocol" },
+    { "path": "../r2-science" },
+    { "path": "../r2-store" }
+  ],
+  "include": ["src"]
+}

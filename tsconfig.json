@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/r2-core" },
+    { "path": "packages/r2-policy" },
+    { "path": "packages/r2-store" },
+    { "path": "packages/r2-protocol" },
+    { "path": "packages/r2-agents" },
+    { "path": "packages/r2-git" },
+    { "path": "packages/r2-literature" },
+    { "path": "packages/r2-science" },
+    { "path": "packages/r2-manuscript" },
+    { "path": "packages/r2-runtime" },
+    { "path": "packages/r2-tui" },
+    { "path": "packages/r2-cli" }
+  ]
+}

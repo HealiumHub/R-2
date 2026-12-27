@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "jsx": "react-jsx"
+  },
+  "references": [{ "path": "../r2-core" }, { "path": "../r2-protocol" }],
+  "include": ["src"]
+}

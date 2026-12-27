@@ -1,0 +1,14 @@
+{
+  "name": "@r2/tui",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "dependencies": {
+    "@r2/core": "workspace:*",
+    "@r2/protocol": "workspace:*",
+    "ink": "^8.0.0",
+    "react": "^19.3.0"
+  }
+}

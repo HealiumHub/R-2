@@ -1,0 +1,16 @@
+{
+  "name": "@r2/runtime",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "dependencies": {
+    "@r2/core": "workspace:*",
+    "@r2/git": "workspace:*",
+    "@r2/policy": "workspace:*",
+    "@r2/protocol": "workspace:*",
+    "@r2/science": "workspace:*",
+    "@r2/store": "workspace:*"
+  }
+}

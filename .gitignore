@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/target
+*.tsbuildinfo
+*.db
+*.db-wal
+*.db-shm
+.r2/local/
+.DS_Store
+coverage/
